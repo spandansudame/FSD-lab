@@ -1,1 +1,1 @@
-"This is batch B2"
+"Changed README file to show pull operation"
