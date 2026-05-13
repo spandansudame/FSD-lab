@@ -1,2 +1,2 @@
-"Changed README file to show pull operation"
+"Changed the README file to show pull operation"
 Final update from Git Bash
